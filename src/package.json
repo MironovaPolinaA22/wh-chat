@@ -1,0 +1,23 @@
+{
+  "name": "whchat",
+  "version": "1.0.0",
+  "description": "",
+    "scripts": {
+    "start": "parcel index.html --port 3004",
+    "build": "parcel build index.html"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "parcel": "^2.13.0",
+    "typescript": "^5.7.0"
+  }
+}
